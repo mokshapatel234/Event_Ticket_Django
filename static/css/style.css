@@ -1,0 +1,90 @@
+body {
+    background: #f8f9fa;
+}
+
+.container {
+    max-width: 1000px;
+}
+
+h2 {
+    font-weight: bold;
+    color: #343a40;
+}
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    margin-bottom: 20px;
+}
+
+.custom-btn {
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    transition: background 0.3s ease-in-out;
+}
+
+.custom-btn:hover {
+    background: linear-gradient(90deg, #0056b3, #00a1cc);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.custom-table th {
+    background-color: #343a40;
+    color: white;
+}
+
+.custom-table td,
+.custom-table th {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.custom-btn-edit {
+    background-color: #ffc107;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.custom-btn-edit:hover {
+    background-color: #e0a800;
+}
+
+.custom-btn-cancel {
+    background-color: #dc3545;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.custom-btn-cancel:hover {
+    background-color: #c82333;
+}
+
+.custom-btn-info {
+    background-color: #17a2b8;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.custom-btn-info:hover {
+    background-color: #138496;
+}

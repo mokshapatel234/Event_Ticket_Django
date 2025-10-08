@@ -1,0 +1,30 @@
+{% extends "events/base.html" %}
+{% load static %}
+
+{% block title %}Create Ticket Type{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow p-4">
+            <h3 class="mb-4 text-center">Create Ticket Type for "{{ event.title }}"</h3>
+
+            <form method="POST">
+                {% csrf_token %}
+                {{ form.non_field_errors }}
+
+                {% for field in form %}
+                    <div class="mb-3">
+                        {{ field.label_tag }}
+                        {{ field }}
+                        <div class="text-danger small">{{ field.errors }}</div>
+                    </div>
+                {% endfor %}
+
+                <button type="submit" class="btn btn-primary w-100">Create Ticket Type</button>
+                <a href="{% url 'manage_ticket_types' event.id %}" class="btn btn-secondary w-100 mt-2">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
